@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Devasya Gohil | Bio</title>
+    <meta
+      name="description"
+      content="The animated 3D bio website of Devasya Gohil, a 12th Science student exploring vibe coding, computer science, cybersecurity, and GitHub."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="space" aria-hidden="true"></canvas>
+    <div class="scroll-meter" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Devasya Gohil home">
+        <span class="brand-mark">DG</span>
+        <span>Devasya</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#links">Links</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero depth-section" aria-labelledby="intro-title">
+        <div class="hero-copy scroll-layer" data-depth="-42">
+          <p class="eyebrow">12th Science Student / CS Learner</p>
+          <h1 id="intro-title">Devasya Gohil</h1>
+          <p class="hero-text">
+            I love vibe coding, learning how computer science works, and building toward a future in
+            cybersecurity.
+          </p>
+          <div class="hero-actions" id="links">
+            <a class="button primary" href="https://github.com/devasya009" target="_blank" rel="noreferrer">
+              <span class="button-icon" aria-hidden="true">GH</span>
+              GitHub
+            </a>
+            <a class="button" href="mailto:devasyart@gmail.com">
+              <span class="button-icon" aria-hidden="true">@</span>
+              Email
+            </a>
+            <a class="button ghost" href="#" aria-label="LinkedIn link placeholder">
+              <span class="button-icon" aria-hidden="true">in</span>
+              LinkedIn soon
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-stage scroll-layer" data-depth="54" aria-label="Animated 3D profile artwork">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="profile-core tilt-card">
+            <div class="core-face front">
+              <span>DG</span>
+              <small>vibe coder</small>
+            </div>
+            <div class="core-face back">
+              <span>CS</span>
+              <small>cybersec path</small>
+            </div>
+          </div>
+          <div class="floating-token token-one">code</div>
+          <div class="floating-token token-two">linux</div>
+          <div class="floating-token token-three">git</div>
+          <div class="floating-token token-four">security</div>
+          <div class="floating-ribbon">12th sci</div>
+        </div>
+      </section>
+
+      <section class="panel-strip" id="about" aria-label="Profile highlights">
+        <article class="glass-panel tilt-card reveal-card">
+          <span class="panel-number">01</span>
+          <h2>Student Mode</h2>
+          <p>Currently studying 12th Science and growing step by step in computer science.</p>
+        </article>
+        <article class="glass-panel tilt-card reveal-card">
+          <span class="panel-number">02</span>
+          <h2>Builder Energy</h2>
+          <p>I like learning by making things, testing ideas fast, and improving them with code.</p>
+        </article>
+        <article class="glass-panel tilt-card reveal-card">
+          <span class="panel-number">03</span>
+          <h2>Next Target</h2>
+          <p>Cybersecurity is the field I want to understand deeply: systems, networks, and defense.</p>
+        </article>
+      </section>
+
+      <section class="lab" id="interests" aria-labelledby="lab-title">
+        <div class="section-heading">
+          <p class="eyebrow">What I Am Exploring</p>
+          <h2 id="lab-title">A creative CS learning lab</h2>
+        </div>
+        <div class="lab-grid">
+          <article class="lab-card tilt-card reveal-card">
+            <span class="lab-icon" aria-hidden="true">{ }</span>
+            <h3>Vibe Coding</h3>
+            <p>Turning ideas into interactive projects and learning from every experiment.</p>
+          </article>
+          <article class="lab-card tilt-card reveal-card">
+            <span class="lab-icon" aria-hidden="true">#</span>
+            <h3>GitHub</h3>
+            <p>Building a public coding footprint at <strong>devasya009</strong>.</p>
+          </article>
+          <article class="lab-card tilt-card reveal-card">
+            <span class="lab-icon" aria-hidden="true">[ ]</span>
+            <h3>Cybersecurity</h3>
+            <p>Curious about ethical hacking, secure systems, and how attacks are prevented.</p>
+          </article>
+          <article class="lab-card tilt-card reveal-card">
+            <span class="lab-icon" aria-hidden="true">AI</span>
+            <h3>Learning Fast</h3>
+            <p>Using modern tools to explore topics, practice code, and build momentum.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-band reveal-card" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Connect</p>
+          <h2 id="contact-title">Let us build something cool.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:devasyart@gmail.com">devasyart@gmail.com</a>
+          <a class="button" href="https://github.com/devasya009" target="_blank" rel="noreferrer">github.com/devasya009</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Designed for Devasya Gohil.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
